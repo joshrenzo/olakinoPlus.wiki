@@ -4,8 +4,8 @@ This wiki page is dedicated to all project topics related to the data management
 insert software block diagram here
 
 # Database Format
+insert database format here
 
 # Languages and Frameworks Used
-* SQL
-* Python
+insert languages and frameworks used here
 

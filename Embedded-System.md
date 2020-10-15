@@ -17,3 +17,6 @@ Insert PCB layout here
 
 # Bill of Materials
 Insert bill of materials here
+
+# Power Analysis
+Insert power analysis here

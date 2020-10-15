@@ -1,7 +1,6 @@
-# Home
-# Project Description
-# Subsystems
-* Embedded System
-* Database
-* Dashboard
-* Structure
+### Home
+### Subsystems
+[Embedded System](https://github.com/joshrenzo/mindProject/wiki/Embedded-System)\
+[Database](https://github.com/joshrenzo/mindProject/wiki/Database)\
+[Dashboard](https://github.com/joshrenzo/mindProject/wiki/Dashboard)\
+[Structure](https://github.com/joshrenzo/mindProject/wiki/Structure)

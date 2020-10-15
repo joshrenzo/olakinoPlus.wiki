@@ -19,6 +19,10 @@ This team will focus on the protection of nurses by introducing a novel, non-con
 
 
 # Subsystems
+| Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 |
+|:---:|:---:|:---:|:---:|
+|<img src="https://tinyurl.com/y2vu7mqz" width="360">|<img src="https://tinyurl.com/yxdjmwc6" width="360">|<img src="https://tinyurl.com/y2azacvl" width="360">|<img src="https://tinyurl.com/y4bcy5gn" width="360">|
+
 * [Embedded System](https://github.com/joshrenzo/mindProject/wiki/Embedded-System)
 * [Database](https://github.com/joshrenzo/mindProject/wiki/Database)
 * Dashboard

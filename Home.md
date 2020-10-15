@@ -1,4 +1,4 @@
-Welcome to the _**insert project name here*_ wiki!\
+Welcome to the _**insert project name here**_ wiki!\
 <img src="https://tinyurl.com/yytrq34e" width="720">
 
 # Team Members

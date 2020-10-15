@@ -1,4 +1,3 @@
-# Subsystem Overview
 This wiki page is dedicated to all project topics related to the electrical hardware design of _**insert project name here**_
 
 # Signal Block Diagram

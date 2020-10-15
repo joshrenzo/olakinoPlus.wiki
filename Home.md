@@ -1,5 +1,5 @@
 Welcome to the MIND Project wiki!\
-<img src="https://scontent.fhnl3-1.fna.fbcdn.net/v/t1.0-9/65199370_1057013034488402_4131250336746700800_o.png?_nc_cat=101&_nc_sid=09cbfe&_nc_ohc=MO4PgBBZFTkAX80G0NI&_nc_ht=scontent.fhnl3-1.fna&oh=8b32ba00da28706c1014b0623a1bea2c&oe=5FACB4DF" width="180">
+<img src="https://tinyurl.com/yytrq34e" width="720">
 
 # Team Members
 |Team Lead | Software Engineer | Electrical Hardware Engineer | Component Design Engineer |
@@ -12,7 +12,7 @@ Welcome to the MIND Project wiki!\
 
 # Project Description
 ## Motivation
-Since the advent of COVID-19, the world has seen an unprecedented amount of hospitalizations due to the virus outbreak. In the United States alone, we have seen over 200,000 COVID-related deaths. Of the 200,000 deaths, around  
+Since the advent of COVID-19, the world has seen an unprecedented amount of hospitalizations due to the virus outbreak. In the United States alone, we have seen over 200,000 COVID-related deaths. Of the 200,000 deaths, around 900 were nurses who were working on the front-line in the fight against the virus. Many of these nurses contracted COVID from patients they were treating. As a result, these brave nurses soon found themselves becoming patients in the very hospitals they worked in. In these hard times, we must make sure to protect our nurses as they are the ones who will lead us through this pandemic.
 
 
 # Subsystems

@@ -20,6 +20,6 @@ This team will focus on the protection of nurses by introducing a novel, non-con
 
 # Subsystems
 * [Embedded System](https://github.com/joshrenzo/mindProject/wiki/Embedded-System)
-* Database
+* [Database] (https://github.com/joshrenzo/mindProject/wiki/Database)
 * Dashboard
 * Structure

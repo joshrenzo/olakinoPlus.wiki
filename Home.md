@@ -16,7 +16,7 @@ Since the advent of COVID-19, the world has seen an unprecedented amount of hosp
 
 
 # Subsystems
-* Embedded System
+* [Embedded System](https://github.com/joshrenzo/mindProject/wiki/Embedded-System)
 * Database
 * Dashboard
 * Structure

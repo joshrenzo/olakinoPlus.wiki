@@ -1,4 +1,4 @@
-# Team Members
+### Team Members
 |Team Lead | Software Engineer | Electrical Hardware Engineer | Component Design Engineer |
 |:---:|:---:|:---:|:---:|
 |<img src="https://lab.scel-hawaii.org/uploads/user/avatar/josh%20renzo_claudio.jpg" width="360">|<img src="https://tinyurl.com/y23y5qq9" width="360">|<img src="https://tinyurl.com/y6pmfuoe" width="360">|<img src="https://github.com/favicon.ico" width="360">|

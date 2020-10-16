@@ -20,3 +20,6 @@ Insert bill of materials here
 
 # Power Analysis
 Insert power analysis here
+
+# Notes and Useful Links
+Insert any notes and links here

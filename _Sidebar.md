@@ -1,6 +1,6 @@
 ### [Home](https://github.com/joshrenzo/mindProject/wiki)
 * [Meet the Team!](https://github.com/joshrenzo/mindProject/wiki/Team)
-### Subsystems
+### [Subsystems](https://github.com/joshrenzo/mindProject/wiki/Subsystems)
 * [Embedded System](https://github.com/joshrenzo/mindProject/wiki/Embedded-System)
 * [Database](https://github.com/joshrenzo/mindProject/wiki/Database)
 * [Dashboard](https://github.com/joshrenzo/mindProject/wiki/Dashboard)

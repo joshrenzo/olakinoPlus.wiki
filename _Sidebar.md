@@ -1,5 +1,5 @@
 ### [Home](https://github.com/joshrenzo/mindProject/wiki)
-* [Meet the Team!](https://github.com/joshrenzo/mindProject/wiki/Team)
+* [Meet the Team!](https://github.com/joshrenzo/mindProject/wiki/Meet-the-Team!)
 ### [Subsystems](https://github.com/joshrenzo/mindProject/wiki/Subsystems)
 * [Embedded System](https://github.com/joshrenzo/mindProject/wiki/Embedded-System)
 * [Database](https://github.com/joshrenzo/mindProject/wiki/Database)

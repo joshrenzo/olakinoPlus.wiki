@@ -8,6 +8,8 @@ Welcome to the _**insert project name here**_ wiki!\
 |**Josh Renzo Claudio** | **Clyde James Felix** | **Keolakanealohanokeakua Macloves** |**Brionna Akedo**|
 |M.S. Electrical Engineering 2021|M.S. Electrical Engineering 2022|M.S. Electrical Engineering 2022|B.S. Civil Engineering 2022|
 
+If you want to learn more about our team, [click here](https://github.com/joshrenzo/mindProject/wiki/Meet-the-Team!) to visit our team page!
+
 
 
 # Project Description

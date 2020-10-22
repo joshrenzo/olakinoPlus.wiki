@@ -1,4 +1,4 @@
-This wiki page is dedicated to all project topics related to the data visualization component of _**insert project name here**_
+This wiki page is dedicated to all project topics related to the data visualization component of **Olakino+**
 
 # Dashboard layout
 insert dashboard layout here

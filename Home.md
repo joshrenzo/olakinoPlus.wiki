@@ -1,5 +1,5 @@
 Welcome to the **Olakino+** wiki!\
-<img src="https://user-images.githubusercontent.com/31784089/96845699-af593200-13ec-11eb-8492-83ed13227b4b.png">
+<img src="https://user-images.githubusercontent.com/31784089/96847676-2f809700-13ef-11eb-83df-2123b61b3488.png">
 
 # Team Members
 |Team Lead | Software Engineer | Electrical Hardware Engineer | Component Design Engineer |

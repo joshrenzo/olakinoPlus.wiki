@@ -1,5 +1,6 @@
-Welcome to the **Olakino+** wiki!\
-<img src="https://tinyurl.com/yytrq34e" width="720">
+<img src="https://user-images.githubusercontent.com/31784089/96845699-af593200-13ec-11eb-8492-83ed13227b4b.png">\
+Welcome to the **Olakino+** wiki!
+
 
 # Team Members
 |Team Lead | Software Engineer | Electrical Hardware Engineer | Component Design Engineer |

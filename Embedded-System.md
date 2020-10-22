@@ -1,4 +1,4 @@
-This wiki page is dedicated to all project topics related to the electrical hardware design of _**insert project name here**_
+This wiki page is dedicated to all project topics related to the electrical hardware design of **Olakino+**
 
 # Signal Block Diagram
 Insert signal block diagram here

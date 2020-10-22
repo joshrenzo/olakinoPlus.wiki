@@ -1,5 +1,5 @@
 ### [Home](https://github.com/joshrenzo/mindProject/wiki)
-* [Meet the Team!](https://github.com/joshrenzo/mindProject/wiki/Meet-the-Team!)
+* [Contact Us](https://github.com/joshrenzo/mindProject/wiki/Meet-the-Team!)
 * [Project Description](https://github.com/joshrenzo/mindProject/wiki/Project-Description)
 * [Project Schedule](https://github.com/joshrenzo/olakinoPlus/wiki/Schedule)
 

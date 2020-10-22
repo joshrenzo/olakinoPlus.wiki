@@ -1,7 +1,7 @@
 ### [Home](https://github.com/joshrenzo/mindProject/wiki)
 * [Meet the Team!](https://github.com/joshrenzo/mindProject/wiki/Meet-the-Team!)
 * [Project Description](https://github.com/joshrenzo/mindProject/wiki/Project-Description)
-
+* [Project Schedule](https://github.com/joshrenzo/olakinoPlus/wiki/Schedule)
 
 ### [Subsystems](https://github.com/joshrenzo/mindProject/wiki/Subsystems)
 * [Embedded System](https://github.com/joshrenzo/mindProject/wiki/Embedded-System)

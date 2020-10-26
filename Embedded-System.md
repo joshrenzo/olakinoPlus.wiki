@@ -1,10 +1,11 @@
 This wiki page is dedicated to all project topics related to the electrical hardware design of **Olakino+**
 
-# Signal Block Diagram
-Insert signal block diagram here
 
 # Power Block Diagram
-Insert power block diagram here
+![image](https://user-images.githubusercontent.com/31784089/97147469-a67aa000-170d-11eb-8d1e-47c309c9fac0.png)
+
+# Signal Block Diagram
+Insert signal block diagram here
 
 # Source Code Block Diagram
 Insert source code block diagram here

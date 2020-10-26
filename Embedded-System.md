@@ -2,10 +2,10 @@ This wiki page is dedicated to all project topics related to the electrical hard
 
 
 # Power Block Diagram
-![image](https://user-images.githubusercontent.com/31784089/97153202-33295c00-1716-11eb-814d-3653587cbbd5.png)
+![image](https://user-images.githubusercontent.com/31784089/97153773-1fcac080-1717-11eb-8535-11d4251a6c49.png)
 
 # Signal Block Diagram
-![image](https://user-images.githubusercontent.com/31784089/97153338-6d92f900-1716-11eb-948b-2b5062c5fd5c.png)
+![image](https://user-images.githubusercontent.com/31784089/97153785-26f1ce80-1717-11eb-86b8-a452e3d5353f.png)
 
 # Source Code Block Diagram
 Insert source code block diagram here

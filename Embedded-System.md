@@ -5,7 +5,7 @@ This wiki page is dedicated to all project topics related to the electrical hard
 ![image](https://user-images.githubusercontent.com/31784089/97147469-a67aa000-170d-11eb-8d1e-47c309c9fac0.png)
 
 # Signal Block Diagram
-Insert signal block diagram here
+![image](https://user-images.githubusercontent.com/31784089/97150712-9fa25c00-1712-11eb-9f0b-a5462515c06a.png)
 
 # Source Code Block Diagram
 Insert source code block diagram here

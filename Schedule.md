@@ -1,3 +1,3 @@
 # GANTT Chart
 
-![image](https://user-images.githubusercontent.com/31784089/96837624-70be7a00-13e2-11eb-8dab-40073ab5d842.png)
+![image](https://user-images.githubusercontent.com/31784089/97256120-4c81e500-17b6-11eb-988c-ae5abc865076.png)

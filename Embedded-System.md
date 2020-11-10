@@ -11,7 +11,7 @@ This wiki page is dedicated to all project topics related to the electrical hard
 Insert source code block diagram here
 
 # PCB Schematic
-Insert PCB schematic here
+![image](https://user-images.githubusercontent.com/31784089/98623705-5cb6bb80-22b0-11eb-932f-717f81e38c7a.png)
 
 # PCB Layout
 Insert PCB layout here

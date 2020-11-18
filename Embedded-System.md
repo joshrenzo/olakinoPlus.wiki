@@ -11,16 +11,19 @@ This wiki page is dedicated to all project topics related to the electrical hard
 Insert source code block diagram here
 
 # PCB Schematic
-![image](https://user-images.githubusercontent.com/31784089/98623705-5cb6bb80-22b0-11eb-932f-717f81e38c7a.png)
+![image](https://user-images.githubusercontent.com/31784089/99513566-e0b31800-292e-11eb-853d-e7e52946ab67.png)
 
 # PCB Layout
-Insert PCB layout here
+![image](https://user-images.githubusercontent.com/31784089/99513589-e577cc00-292e-11eb-9c2f-1af886c77d27.png)
 
 # Bill of Materials
-Insert bill of materials here
+* ATmega328p Microcontroller
+* FT232 Programmer
+* ____Op Amp
+* Assorted Ceramic Capacitors
+* Assorted Electrolytic Capacitors
+* Assorted Resistors
 
-# Power Analysis
-Insert power analysis here
 
 # Notes and Useful Links
 Insert any notes and links here

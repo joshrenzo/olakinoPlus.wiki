@@ -2,11 +2,11 @@ Welcome to the **Olakino+** wiki!\
 <img src="https://user-images.githubusercontent.com/31784089/96847676-2f809700-13ef-11eb-83df-2123b61b3488.png">
 
 # Team Members
-|Team Lead | Software Engineer | Embedded System Engineer | Component Design Engineer |
-|:---:|:---:|:---:|:---:|
-|<img src="https://lab.scel-hawaii.org/uploads/user/avatar/josh%20renzo_claudio.jpg" width="360">|<img src="https://tinyurl.com/y23y5qq9" width="360">|<img src="https://tinyurl.com/y6pmfuoe" width="360">|<img src="https://github.com/favicon.ico" width="360">|
-|**Josh Renzo Claudio** | **Clyde James Felix** | **Keolakanealohanokeakua Macloves** |**Brionna Akedo**|
-|M.S. Electrical Engineering 2021|M.S. Electrical Engineering 2021|M.S. Electrical Engineering 2022|B.S. Civil Engineering 2022|
+|Team Lead | Software Engineer | Embedded System Engineer |
+|:---:|:---:|:---:|
+|<img src="https://lab.scel-hawaii.org/uploads/user/avatar/josh%20renzo_claudio.jpg" width="360">|<img src="https://tinyurl.com/y23y5qq9" width="360">|<img src="https://tinyurl.com/y6pmfuoe" width="360">|
+|**Josh Renzo Claudio** | **Clyde James Felix** | **Keolakanealohanokeakua Macloves** |
+|M.S. Electrical Engineering 2021|M.S. Electrical Engineering 2021|M.S. Electrical Engineering 2022|
 
 If you want to learn more about our team, [click here](https://github.com/joshrenzo/mindProject/wiki/Meet-the-Team!) to visit our team page!
 
